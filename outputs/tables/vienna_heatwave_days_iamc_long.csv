@@ -1,0 +1,82 @@
+model,scenario,region,variable,unit,year,value
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2020,25.894764322390817
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2030,22.98769687878613
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2040,24.200075001442336
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2050,25.025993769110944
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2060,26.59609415565684
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2070,28.13293717186869
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2080,31.295269139791152
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2090,32.43452374084117
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Min,days/year,2100,34.0835285293948
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2020,25.894764322390817
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2030,30.719832112156
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2040,33.038689205561646
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2050,34.839623838919984
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2060,37.57560145387412
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2070,41.14167195522991
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2080,46.3868112848324
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2090,51.23428719783073
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Mean,days/year,2100,53.178393815265686
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2020,25.894764322390817
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2030,37.4183032366007
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2040,44.413200253851045
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2050,52.19027577453413
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2060,60.477759187676696
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2070,67.33628915940692
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2080,75.91655224138925
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2090,84.48769687878612
+UrbClim,2020 climate policies,Vienna,Heatwave days per year|Max,days/year,2100,86.8517481105406
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2020,25.43596319159984
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2030,23.15519817688802
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2040,23.65375007211677
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2050,23.952601973114863
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2060,23.962556972249462
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2070,23.7852333698725
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2080,24.0152108694398
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2090,24.59383834304506
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Min,days/year,2100,24.86498874978365
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2020,25.43596319159984
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2030,29.97766399353834
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2040,31.22153118329199
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2050,32.767902267351296
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2060,34.468940748860554
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2070,34.74008538625743
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2080,35.21835516067617
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2090,34.56526279351526
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Mean,days/year,2100,34.970062885824724
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2020,25.43596319159984
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2030,37.64880863093521
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2040,46.807941498874975
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2050,53.755302025038944
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2060,57.095707609761725
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2070,56.990968095540296
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2080,57.30860497317256
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2090,62.44078924594704
+UrbClim,Delayed climate action,Vienna,Heatwave days per year|Max,days/year,2100,61.23324294697975
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2020,26.03787861305025
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2030,23.810480009230947
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2040,24.71730514048347
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2050,24.587370910979057
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2060,23.72569953268332
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2070,24.2332256389546
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2080,24.02231581376565
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2090,23.668311890613275
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Min,days/year,2100,23.237581491951765
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2020,26.03787861305025
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2030,29.461460797323024
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2040,32.13300351929845
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2050,32.915995499913464
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2060,31.7317948422085
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2070,32.38182080424623
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2080,30.256585703571226
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2090,29.17113886805516
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Mean,days/year,2100,29.71882824669705
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2020,26.03787861305025
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2030,35.7412075232216
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2040,41.407194369122486
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2050,42.597242254658745
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2060,40.48898344198926
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2070,40.18295159522298
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2080,39.31530606357814
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2090,38.57343218138811
+UrbClim,Shifting pathways,Vienna,Heatwave days per year|Max,days/year,2100,37.9397421104252
